@@ -9,5 +9,5 @@ Bem-vindo ao repositório central da organização **debs-b**. Aqui você encont
 - [**eda-ecommerce**](https://github.com/debs-b/eda-ecommerce): Análise de e-commerce brasileiro.
 - [**eda-titanic**](https://github.com/debs-b/eda-titanic): O clássico Titanic.
 - [**desafio-uber**](https://github.com/debs-b/desafio-uber): Análise de corridas do Uber.
-- [**eda-classes-online**](https://github.com/debs-b/eda-classes-online): Desafio prático de dados de marketing.
+- [**desafio-classes-online**](https://github.com/debs-b/desafio-classes-online): Desafio prático de dados de marketing.
 - [**dados-ausentes-outliers**](https://github.com/debs-b/dados-ausentes-outliers): Como lidar com dados faltantes e outliers.
